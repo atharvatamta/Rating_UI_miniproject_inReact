@@ -5,7 +5,10 @@ import Rating from "./components/Rating";
 const App = () => {
   return (
     <div>
-      <Rating />
+     <Rating
+     color = "red"
+      heading = "Rate your service"
+  feedbackMessages={['Hate it', 'Dislike it', 'Meh', 'Like it', 'Love it']}/>
     </div>
   );
 };
